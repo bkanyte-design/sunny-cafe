@@ -1,1 +1,13 @@
+// Change the greeting depending on the time of day
+const hour = new Date().getHours();
+let greeting;
 
+if (hour < 12) {
+  greeting = "Good morning! ☀️";
+} else if (hour < 18) {
+  greeting = "Good afternoon! 🌤️";
+} else {
+  greeting = "Good evening! 🌙";
+}
+
+document.querySelector("header p").innerHTML = greeting + "<br>Fresh coffee & warm cakes";
